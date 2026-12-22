@@ -32,7 +32,7 @@ export default function Projects() {
                   </h3>
                   <p className="mt-2 text-sm leading-normal font-work">
                     An AI based revenue forecasting web application that
-                    predicts a province's revenue based on historical data,
+                    predicts a province&apos;s revenue based on historical data,
                     providing insights for better financial planning and
                     decision-making.
                   </p>
